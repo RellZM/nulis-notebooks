@@ -1,7 +1,0 @@
-# Checkpoint Bima — U2 (2026-12-10)
-Selesai: satu activity bertab (Tabs.kt + MainActivity.kt; tab diingat di prefs "nulis"/"tabs", tutup otomatis lewat dao.search("")), beranda (NotebookList.kt: sidebar Dokumen/Favorit/Sampah, cari, urut Tanggal/Nama, pilih banyak: pindah/favorit/buang, folder, sampah pulihkan/hapus permanen + konfirmasi, urungkan buang), pengaturan tema gelap (default, prefs "dark"), dialog Notebook baru besar (NewNotebook.kt: cover/kertas bergantian, ukuran, orientasi, 6 warna, 9 template berkategori + pratinjau), 40 cover berkategori (Cover.kt, kunci "0".."7" tidak diubah), ikon sendiri (Icons.kt). EditorActivity dihapus; tombol Focus Pen di MainActivity, hanya editor tab aktif yang tersusun.
-Build: assembleDebug + assembleDebugAndroidTest lulus. Test: am instrument OK (46 tests), termasuk TabsTest (6) dan CoverTest (2).
-Lint: 6 error RestrictedApi, semuanya sudah ada sebelumnya (dispatchKeyEvent pindah dari EditorActivity; Editor.kt/Spike.kt milik Galih).
-Device: APK terpasang (install -r), beranda tampil benar (tema gelap, notebook user "Miaw" cover lama sama). Uji UI lain BELUM: user sedang memakai tablet, jadi saya berhenti tap. Tidak ada notebook/folder uji yang dibuat.
-Belum dicek di device: dialog Notebook baru, buka/pindah/tutup tab, goresan tetap ada setelah pindah tab, Focus Pen di tab aktif, sampah/folder/pilih banyak, tema terang, layar sempit.
-Langkah berikut: Sekar uji daftar di atas di device saat tablet bebas; Galih (U3) gambar template/ukuran/kertas gelap di editor dan cover halaman pertama.
